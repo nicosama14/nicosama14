@@ -15,7 +15,9 @@
 
 ## About
 
-Research engineer focused on making AI-based diagnostic systems more transferable, reliable, and effective beyond simulations and laboratory benchmarks. My background integrates signal processing, machine learning, fault detection and diagnosis, mathematical modeling, and industrial instrumentation. I aim to continue building diagnostic tools that bridge the gap between research and practical deployment.
+I am an electromechanical engineer with an M.Sc. in Electrical Engineering, specializing in signal processing at KFUPM.
+
+My research lies at the intersection of signal processing, machine learning, and mathematical modeling, with a particular interest in understanding how intelligent computational methods can be developed, interpreted, and reliably applied to real-world engineering systems.
 
 ## Research interests
 
