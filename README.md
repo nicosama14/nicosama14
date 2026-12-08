@@ -18,13 +18,13 @@
 
 ## About
 
-Research engineer focused on making AI-based diagnostic systems more transferable, reliable, and effective beyond simulations and laboratory benchmarks. My background integrates signal processing, machine learning, fault detection and diagnosis, mathematical modeling, and industrial instrumentation. I aim to continue building diagnostic tools that bridge the gap between research and practical deployment.
+Research engineer focused on making AI-based diagnostic systems more transferable, reliable, and effective beyond simulations and laboratory benchmarks. My background combines signal processing, machine learning, fault detection and diagnosis, mathematical modeling, and industrial instrumentation. I aim to develop intelligent engineering solutions that bridge the gap between computational research and real-world applications.
 
 ## Research interests
 
-- **Signals and representations** · Time-series analysis, time-frequency methods, and representation learning.
-- **Reliable machine learning** · Explainability, robustness, and domain generalization.
-- **Physical systems** · Mathematical modeling, dynamical systems, numerical simulation, and CAD design.
+- **Signals and representations** · Digital signal processing, time-series analysis, time-frequency methods, and representation learning.
+- **Reliable machine learning** · Deep learning, explainable AI, robustness, and domain generalization.
+- **Physical systems** · Mathematical modeling, dynamical systems, control systems, and robotics.
 
 ## Selected Publications & Preprints
 
