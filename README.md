@@ -1,13 +1,13 @@
 <h1>
   <picture>
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/harmonics-compact-dark-animated.svg">
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/hero/harmonics-compact-dark-still.svg">
-    <source media="(max-width: 620px) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/harmonics-compact-light-animated.svg">
-    <source media="(max-width: 620px)" srcset="./assets/hero/harmonics-compact-light-still.svg">
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/harmonics-wide-dark-animated.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/harmonics-wide-dark-still.svg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/hero/harmonics-wide-light-animated.svg">
-    <img src="./assets/hero/harmonics-wide-light-still.svg" width="100%" alt="Nicolás Salguero España — Electromechanical Engineer &amp; Researcher">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/trama-convolucional-compact-dark-animated.svg">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/hero/trama-convolucional-compact-dark-still.svg">
+    <source media="(max-width: 620px) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/trama-convolucional-compact-light-animated.svg">
+    <source media="(max-width: 620px)" srcset="./assets/hero/trama-convolucional-compact-light-still.svg">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/trama-convolucional-wide-dark-animated.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/trama-convolucional-wide-dark-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/hero/trama-convolucional-wide-light-animated.svg">
+    <img src="./assets/hero/trama-convolucional-wide-light-still.svg" width="100%" alt="Nicolás Salguero España — Electromechanical Engineer &amp; Researcher">
   </picture>
 </h1>
 
