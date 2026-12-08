@@ -18,7 +18,7 @@
 
 ## About
 
-Research engineer focused on making AI-based diagnostic systems more transferable, reliable, and effective beyond simulations and laboratory benchmarks. My background combines signal processing, machine learning, fault detection and diagnosis, mathematical modeling, and industrial instrumentation. I aim to develop intelligent engineering solutions that bridge the gap between computational research and real-world applications.
+I am a research engineer focused on making AI-based diagnostic systems more transferable, reliable, and effective beyond simulations and laboratory benchmarks. My background combines signal processing, machine learning, fault detection and diagnosis, mathematical modeling, and industrial instrumentation. I aim to develop intelligent engineering solutions that bridge the gap between computational research and real-world applications.
 
 ## Research interests
 
